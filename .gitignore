@@ -1,0 +1,66 @@
+# RStudio
+.Rproj.user/
+
+# R history
+.Rhistory
+.RData
+.Ruserdata
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Raw GEO data
+data/raw/
+data/CEL/
+data/GEO_download/
+
+# Raw microarray files
+*.CEL
+*.CEL.gz
+
+# RStudio
+.Rproj.user/
+.Rhistory
+.RData
+
+# -----------------------------
+# RStudio
+# -----------------------------
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# -----------------------------
+# Raw GEO data
+# -----------------------------
+data/raw/
+
+*.CEL
+*.CEL.gz
+
+# -----------------------------
+# Large workspace files
+# -----------------------------
+results/reports/Final_Workspace.RData
+
+# -----------------------------
+# Logs
+# -----------------------------
+logs/
+
+# -----------------------------
+# OS files
+# -----------------------------
+.DS_Store
+Thumbs.db

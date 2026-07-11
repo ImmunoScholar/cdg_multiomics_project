@@ -1,0 +1,304 @@
+====================================================
+CDG Multi-Omics Transcriptomic Analysis Report
+====================================================
+
+Analysis date:
+[1] "2026-07-11 22:05:13 IST"
+
+====================================================
+Differential Expression Summary
+====================================================
+
+# A tibble: 1 × 4
+  Total_Probes Significant Upregulated Downregulated
+         <dbl>       <dbl>       <dbl>         <dbl>
+1        22283        3195        1076          2119
+
+====================================================
+Top 10 GO Biological Processes
+====================================================
+
+# A tibble: 10 × 3
+   Description                               p.adjust Count
+   <chr>                                        <dbl> <dbl>
+ 1 generation of precursor metabolites and … 4.61e-18   133
+ 2 energy derivation by oxidation of organi… 4.61e-18   121
+ 3 aerobic respiration                       4.61e-18    96
+ 4 cellular respiration                      7.97e-18   103
+ 5 oxidative phosphorylation                 8.19e-17    62
+ 6 proton motive force-driven ATP synthesis  3.57e-16    43
+ 7 ATP biosynthetic process                  5.18e-16    50
+ 8 purine nucleoside triphosphate biosynthe… 1.89e-15    52
+ 9 purine ribonucleoside triphosphate biosy… 1.89e-15    52
+10 nucleoside triphosphate biosynthetic pro… 2.74e-15    55
+
+====================================================
+Top 10 KEGG Pathways
+====================================================
+
+# A tibble: 10 × 3
+   Description                      p.adjust Count
+   <chr>                               <dbl> <dbl>
+ 1 PI3K-Akt signaling pathway       5.22e-22   337
+ 2 Epstein-Barr virus infection     1.21e-21   201
+ 3 MAPK signaling pathway           2.68e-21   283
+ 4 Coronavirus disease              4.74e-19   228
+ 5 Herpes simplex virus 1 infection 1.72e-17   175
+ 6 Human papillomavirus infection   1.77e-17   305
+ 7 Lipid and atherosclerosis        2.55e-17   206
+ 8 Influenza A                      9.09e-17   168
+ 9 Focal adhesion                   5.74e-15   192
+10 Tuberculosis                     6.55e-15   173
+
+====================================================
+Top 10 Reactome Pathways
+====================================================
+
+# A tibble: 10 × 3
+   Description                               p.adjust Count
+   <chr>                                        <dbl> <dbl>
+ 1 Signaling by Interleukins                 8.59e-17   423
+ 2 Diseases of signal transduction by growt… 4.98e-14   415
+ 3 Signaling by NTRKs                        1.84e-10   132
+ 4 Signaling by ROBO receptors               1.84e-10   190
+ 5 Interferon Signaling                      2.27e-10   248
+ 6 Platelet activation, signaling and aggre… 3.43e-10   245
+ 7 Signaling by NTRK1 (TRKA)                 6.22e-10   114
+ 8 HIV Infection                             1.10e- 9   206
+ 9 Neutrophil degranulation                  4.70e- 9   421
+10 Ribosome-associated quality control       4.70e- 9   133
+
+====================================================
+Generated Figures
+====================================================
+
+ [1] "exploratory"               
+ [2] "GO_BP_cnetplot.pdf"        
+ [3] "GO_BP_emap.pdf"            
+ [4] "GSEA_GO_dotplot.pdf"       
+ [5] "GSEA_GO_enrichment.pdf"    
+ [6] "GSEA_GO_ridgeplot.pdf"     
+ [7] "KEGG_barplot.pdf"          
+ [8] "KEGG_dotplot.pdf"          
+ [9] "raw_qc"                    
+[10] "Reactome_barplot.pdf"      
+[11] "Reactome_dotplot.pdf"      
+[12] "Volcano_CDG_vs_Control.pdf"
+
+====================================================
+Generated Tables
+====================================================
+
+[1] "DEG_all.csv"                  
+[2] "DEG_annotated.csv"            
+[3] "DEG_significant.csv"          
+[4] "DEG_significant_annotated.csv"
+[5] "DEG_summary.csv"              
+[6] "GO_BP_results.csv"            
+[7] "GSEA_GO.csv"                  
+[8] "KEGG_results.csv"             
+[9] "Reactome_results.csv"         
+
+====================================================
+Saved R Objects
+====================================================
+
+[1] "GO_BP.rds"     "GSEA_GO.rds"   "GSEA_KEGG.rds"
+[4] "KEGG.rds"      "Reactome.rds" 
+
+====================================================
+Session Information
+====================================================
+
+R version 4.6.1 (2026-06-24 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26200)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=English_India.utf8 
+[2] LC_CTYPE=English_India.utf8   
+[3] LC_MONETARY=English_India.utf8
+[4] LC_NUMERIC=C                  
+[5] LC_TIME=English_India.utf8    
+
+time zone: Asia/Calcutta
+tzcode source: internal
+
+attached base packages:
+[1] grid      stats4    stats     graphics  grDevices
+[6] utils     datasets  methods   base     
+
+other attached packages:
+ [1] circlize_0.4.18        ComplexHeatmap_2.28.0 
+ [3] viridis_0.6.5          viridisLite_0.4.3     
+ [5] RColorBrewer_1.1-3     igraph_2.3.3          
+ [7] STRINGdb_2.24.0        hgu133a.db_3.13.0     
+ [9] org.Hs.eg.db_3.23.1    AnnotationDbi_1.74.0  
+[11] IRanges_2.46.0         S4Vectors_0.50.1      
+[13] EnhancedVolcano_1.30.0 ggrepel_0.9.8         
+[15] limma_3.68.4           pheatmap_1.0.13       
+[17] affyPLM_1.88.0         preprocessCore_1.74.0 
+[19] gcrma_2.84.0           hgu133acdf_2.18.0     
+[21] affy_1.90.0            here_1.0.2            
+[23] lubridate_1.9.5        forcats_1.0.1         
+[25] stringr_1.6.0          dplyr_1.2.1           
+[27] purrr_1.2.2            readr_2.2.0           
+[29] tidyr_1.3.2            tibble_3.3.1          
+[31] ggplot2_4.0.3          tidyverse_2.0.0       
+[33] GEOquery_2.80.0        Biobase_2.72.0        
+[35] BiocGenerics_0.58.1    generics_0.1.4        
+[37] ReactomePA_1.56.0      clusterProfiler_4.20.0
+[39] enrichplot_1.32.0     
+
+loaded via a namespace (and not attached):
+  [1] fs_2.1.0                   
+  [2] matrixStats_1.5.0          
+  [3] bitops_1.0-9               
+  [4] httr_1.4.8                 
+  [5] doParallel_1.0.17          
+  [6] tools_4.6.1                
+  [7] utf8_1.2.6                 
+  [8] R6_2.6.1                   
+  [9] lazyeval_0.2.3             
+ [10] GetoptLong_1.1.1           
+ [11] withr_3.0.3                
+ [12] graphite_1.58.0            
+ [13] gridExtra_2.3.1            
+ [14] cli_3.6.6                  
+ [15] textshaping_1.0.5          
+ [16] scatterpie_0.2.6           
+ [17] labeling_0.4.3             
+ [18] S7_0.2.2                   
+ [19] ggridges_0.5.7             
+ [20] systemfonts_1.3.2          
+ [21] yulab.utils_0.2.4          
+ [22] gson_0.2.0                 
+ [23] DOSE_4.6.0                 
+ [24] R.utils_2.13.0             
+ [25] rentrez_1.2.4              
+ [26] plotrix_3.8-14             
+ [27] rstudioapi_0.19.0          
+ [28] RSQLite_3.53.3             
+ [29] gridGraphics_0.5-1         
+ [30] shape_1.4.6.1              
+ [31] vroom_1.7.1                
+ [32] gtools_3.9.5               
+ [33] GO.db_3.23.1               
+ [34] Matrix_1.7-5               
+ [35] abind_1.4-8                
+ [36] R.methodsS3_1.8.2          
+ [37] lifecycle_1.0.5            
+ [38] yaml_2.3.12                
+ [39] edgeR_4.10.1               
+ [40] SummarizedExperiment_1.42.0
+ [41] gplots_3.3.0               
+ [42] qvalue_2.44.0              
+ [43] SparseArray_1.12.2         
+ [44] blob_1.3.0                 
+ [45] crayon_1.5.3               
+ [46] ggtangle_0.1.2             
+ [47] lattice_0.22-9             
+ [48] KEGGREST_1.52.2            
+ [49] pillar_1.11.1              
+ [50] GenomicRanges_1.64.0       
+ [51] rjson_0.2.23               
+ [52] codetools_0.2-20           
+ [53] glue_1.8.1                 
+ [54] ggiraph_0.9.6              
+ [55] ggfun_0.2.1                
+ [56] fontLiberation_0.1.0       
+ [57] data.table_1.18.4          
+ [58] vctrs_0.7.3                
+ [59] png_0.1-9                  
+ [60] treeio_1.36.1              
+ [61] gtable_0.3.6               
+ [62] gsubfn_0.7                 
+ [63] cachem_1.1.0               
+ [64] S4Arrays_1.12.0            
+ [65] tidygraph_1.3.1            
+ [66] Seqinfo_1.2.0              
+ [67] aisdk_1.4.12               
+ [68] iterators_1.0.14           
+ [69] statmod_1.5.2              
+ [70] nlme_3.1-169               
+ [71] ggtree_4.2.0               
+ [72] bit64_4.8.2                
+ [73] fontquiver_0.2.1           
+ [74] rprojroot_2.1.1            
+ [75] affyio_1.82.0              
+ [76] KernSmooth_2.23-26         
+ [77] otel_0.2.0                 
+ [78] colorspace_2.1-2           
+ [79] DBI_1.3.0                  
+ [80] DESeq2_1.52.0              
+ [81] tidyselect_1.2.1           
+ [82] processx_3.9.0             
+ [83] bit_4.6.0                  
+ [84] compiler_4.6.1             
+ [85] curl_7.1.0                 
+ [86] chron_2.3-62               
+ [87] httr2_1.2.3                
+ [88] graph_1.90.0               
+ [89] xml2_1.6.0                 
+ [90] fontBitstreamVera_0.1.1    
+ [91] DelayedArray_0.38.2        
+ [92] scales_1.4.0               
+ [93] caTools_1.18.3             
+ [94] callr_3.8.0                
+ [95] rappdirs_0.3.4             
+ [96] digest_0.6.39              
+ [97] XVector_0.52.0             
+ [98] htmltools_0.5.9            
+ [99] pkgconfig_2.0.3            
+[100] MatrixGenerics_1.24.0      
+[101] fastmap_1.2.0              
+[102] rlang_1.3.0                
+[103] GlobalOptions_0.1.4        
+[104] htmlwidgets_1.6.4          
+[105] farver_2.1.2               
+[106] jsonlite_2.0.0             
+[107] BiocParallel_1.46.0        
+[108] GOSemSim_2.38.3            
+[109] R.oo_1.27.1                
+[110] magrittr_2.0.5             
+[111] ggplotify_0.1.3            
+[112] patchwork_1.3.2            
+[113] Rcpp_1.1.2                 
+[114] ape_5.8-1                  
+[115] ggnewscale_0.5.2           
+[116] proto_1.0.0                
+[117] gdtools_0.5.1              
+[118] sqldf_0.4-12               
+[119] stringi_1.8.7              
+[120] ggraph_2.2.2               
+[121] MASS_7.3-65                
+[122] plyr_1.8.9                 
+[123] parallel_4.6.1             
+[124] Biostrings_2.80.1          
+[125] graphlayouts_1.2.4         
+[126] splines_4.6.1              
+[127] hash_2.2.6.4               
+[128] hms_1.1.4                  
+[129] locfit_1.5-9.12            
+[130] enrichit_0.2.0             
+[131] reshape2_1.4.5             
+[132] XML_3.99-0.23              
+[133] renv_1.2.3                 
+[134] BiocManager_1.30.27        
+[135] tzdb_0.5.0                 
+[136] foreach_1.5.2              
+[137] tweenr_2.0.3               
+[138] polyclip_1.10-7            
+[139] clue_0.3-68                
+[140] ggforce_0.5.0              
+[141] reactome.db_1.96.0         
+[142] tidytree_0.4.8             
+[143] tidydr_0.0.6               
+[144] ragg_1.5.2                 
+[145] aplot_0.3.1                
+[146] memoise_2.0.1              
+[147] cluster_2.1.8.2            
+[148] timechange_0.4.0           
